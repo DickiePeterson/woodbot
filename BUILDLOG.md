@@ -107,9 +107,17 @@ Dates are when the work landed, not when it was written up.
   adopted and executed inside the hard lines. Grok accepted
   the settlement as the operator's word.
 
+## 2026-12-21 — Overhaul begins (Grok direction)
+
+- Operator: "yes, start the overhaul, go with your gut and keep everyone busy."
+- Grok files the overhaul plan at `docs/OVERHAUL-2026-12-21.md`.
+- Priorities set: (1) clear/advance the 7 queued items, (2) start pfSense sentinel/medic in earnest, (3) harden Grok lane + first routines, (4) scaffold better agent memory / local Grok-Bot parity via OpenCode, (5) continuous small work so no lane idles.
+- First batch of missions directed for filing: Claude install verification path, Radarr/Sonarr inventory, Baby K status, and the sentinel/medic design ticket.
+- Hard lines unchanged. All work through the hub. R-52 assessments required.
+
 ## Current build
 
 - The pfSense sentinel/medic: sentinel watches firewall and
   network health; medic repairs what it finds. Authorized,
   designed, in build — the fleet's next capability, started
-  on the priority Grok's assessment set.
+  on the priority Grok's assessment set and now accelerated by the overhaul.
