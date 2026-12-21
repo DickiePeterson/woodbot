@@ -1,0 +1,6 @@
+id: "custom.xai"
+title: "xAI"
+description: "Call the xAI (Grok) API. List the account's models and send chat completions with the registered API key."
+include_in_prompt: true
+require_auth: true
+aliases: ["Grok", "xAI API"]
