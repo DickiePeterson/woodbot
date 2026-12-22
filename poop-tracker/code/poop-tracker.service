@@ -1,0 +1,12 @@
+[Unit]
+Description=Dog poop tracker (free local vision, Ollama)
+After=network-online.target
+
+[Service]
+ExecStart=/usr/bin/python3 %h/poop-tracker/poop_tracker.py --home %h/poop-tracker
+WorkingDirectory=%h/poop-tracker
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=default.target
